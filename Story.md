@@ -7,7 +7,7 @@
 * Intro:  Character walks across the bridge to the boss island   ;
           dialogues about the character being an urban legend (amazing things he did)  ;
           gets to the first gate, befriends the first guard and have it as a companion.   ;
-* General flow:   4 guards to get pass, each with individual dialogue and puzzle. (Little bit like Undertale bosses) ;
+* General flow:   4 guards to get pass, each with individual dialogue and (action) puzzle. (sth like Undertale bosses) ;
                   town with puzzles in between, interactions with characters to discover more background stories and
                   clues for next guard.
 * Things to think about: abilities of character   ;
