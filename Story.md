@@ -1,7 +1,8 @@
 * Title: NO.1000
 * Background: traditional rpg setting, prophecy that after 1000 challenges the boss will destroy the world  ;
             character profile: has no real combat skills, relies on bluffs or traps, makes good potato dishes  ;
-            boss profile: bluffs for potato reasons?????  ;
+            boss profile: similar to our character in a sense that also relies on bluffs and traps 
+            (for potato reasons?????)  ;
             boss island sth like mt st michel
 * Intro:  Character walks across the bridge to the boss island   ;
           dialogues about the character being an urban legend (amazing things he did)  ;
